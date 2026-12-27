@@ -1,0 +1,114 @@
+{
+  "ui-tap": {
+    "seconds": 0.08,
+    "peak": 0.617
+  },
+  "card-select": {
+    "seconds": 0.36,
+    "peak": 0.317
+  },
+  "player-hit": {
+    "seconds": 0.25,
+    "peak": 0.34
+  },
+  "mob-down": {
+    "seconds": 0.2,
+    "peak": 0.363
+  },
+  "level-up": {
+    "seconds": 0.7,
+    "peak": 0.319
+  },
+  "reward": {
+    "seconds": 0.5,
+    "peak": 0.37
+  },
+  "wave-alert": {
+    "seconds": 0.65,
+    "peak": 0.331
+  },
+  "boss-arrive": {
+    "seconds": 1.2,
+    "peak": 0.435
+  },
+  "boss-phase": {
+    "seconds": 0.65,
+    "peak": 0.36
+  },
+  "boss-down": {
+    "seconds": 1.3,
+    "peak": 0.398
+  },
+  "ore-collect": {
+    "seconds": 0.17,
+    "peak": 0.376
+  },
+  "revive": {
+    "seconds": 0.8,
+    "peak": 0.341
+  },
+  "game-over": {
+    "seconds": 1.0,
+    "peak": 0.482
+  },
+  "gate-open": {
+    "seconds": 0.9,
+    "peak": 0.323
+  },
+  "drill-dirt": {
+    "seconds": 0.13,
+    "peak": 0.507
+  },
+  "drill-stone": {
+    "seconds": 0.16,
+    "peak": 0.562
+  },
+  "drill-metal": {
+    "seconds": 0.18,
+    "peak": 0.508
+  },
+  "drill-crystal": {
+    "seconds": 0.23,
+    "peak": 0.558
+  },
+  "drill-special": {
+    "seconds": 0.29,
+    "peak": 0.501
+  },
+  "charge-ready": {
+    "seconds": 0.3,
+    "peak": 0.408
+  },
+  "skill-cast": {
+    "seconds": 0.24,
+    "peak": 0.448
+  },
+  "supply-use": {
+    "seconds": 0.25,
+    "peak": 0.446
+  },
+  "outpost": {
+    "seconds": 24.0,
+    "peak": 0.203
+  },
+  "upper": {
+    "seconds": 24.0,
+    "peak": 0.203
+  },
+  "middle": {
+    "seconds": 24.0,
+    "peak": 0.262
+  },
+  "deep": {
+    "seconds": 24.0,
+    "peak": 0.278
+  },
+  "abyss": {
+    "seconds": 24.0,
+    "peak": 0.272
+  },
+  "boss": {
+    "seconds": 24.0,
+    "peak": 0.284
+  }
+}
